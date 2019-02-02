@@ -142,7 +142,7 @@ In this section you can get a maximum of <strong>1.5 points:</strong>
 
 :pencil2: A server contains one or more channels. Each channel has an unique name. All channels running on the server can be listed. A channel can be password protected. All messages are saved per channel, and message history can be fetched. Messages can be send anonymously, or by choosing a nickname. The nickname can be reserved by creating an password protected account. An account contains the username, a password and an optional email address for restoring the password. Authentication is checked by creating a hash. Messages can contain plain text, or images. Messages can be searched and sorted by user and/or channel.
 
-![](uploads/ebin.chat.png)
+![](uploads/ebinchat.png)
 
 ## API uses
 ---
