@@ -91,7 +91,8 @@ You can get a maximum of <strong>2 points in this section</strong>
 
 ---
 
-:pencil2: *Write here your description*
+:pencil2: Ebin.Chat is a RESTful API that provides functionality for real-time messaging. Instant messages can be sent to channels, and a server can run many different channels for different topics. Channels can be searched by keywords in their name to allow easier joining of interesting channels. The API allows anonymous messaging, but also supports creating an account to reserve a nickname to a single user. Clients using our API may implement services like instant messaging applications, or shoutboxes to get the community involved on your website in real time.
+
 
 ## Main concepts and relations
 ---
@@ -139,9 +140,9 @@ In this section you can get a maximum of <strong>1.5 points:</strong>
 
 
 
-:pencil2: *Write here your text and draw the diagram*
+:pencil2: A server contains one or more channels. Each channel has an unique name. All channels running on the server can be listed. A channel can be password protected. All messages are saved per channel, and message history can be fetched. Messages can be send anonymously, or by choosing a nickname. The nickname can be reserved by creating an password protected account. An account contains the username, a password and an optional email address for restoring the password. Authentication is checked by creating a hash. Messages can contain plain text, or images. Messages can be searched and sorted by user and/or channel.
 
-
+![](uploads/ebin.chat.png)
 
 ## API uses
 ---
@@ -180,7 +181,14 @@ In this section you can get a maximum of <strong>2 points</strong>
 
 
 
-:pencil2: *Write here your text*
+:pencil2: Examples clients that utilize the API:
+* An standalone instant messaging software (like Discord), that allows authenticated users to send messages, images and audio files. New users can see the history of messages. Channels can be public, or hidden and/or password protected. The client uses most of the functionality provided by the API, including channel creating, message sending and fetching, user account creating, and support for many media types from plain text to images, video and audio.
+
+* A shoutbox that is embedded to a website. Users can send messages anonymously, or by choosing a username. The messages can be read by everyone on the website. Only plain text is allowed, and only one message channel is created per website. Only the most recent (30 or so) messages are saved.
+
+* An image hosting site, that utilizes the support for image files. Different channels can be created for different topics, and the users can quickly share images with other users.
+
+* Text-to-speech client, that receives a text string or searchs for an earlier submitted text string. The client converts the text to an audio file by using some other library, and then autoplays the audiofile by utilizing the support for audio.
 
 
 
@@ -223,15 +231,19 @@ You can get a maximum of <strong>2.5 points</strong> in this secton:
 
 
 
-:pencil2: *Write here your text*
+:pencil2: [Rocket.Chat](https://rocket.chat/docs/developer-guides/rest-api/) is an open source project that among other things provides a REST API, that allows controlling the software with API calls. It is a pure REST API that provides various resources for different categories, like handling users, chat channels, authentication, user groups, chat messages and settings.
+
+Users can create accounts, on which they can set an username, and user specific settings. Users can join user groups and chat channels, where they can send text and files. Users can have different permissions to allow adminstrating a channel.
+
+Rocket.Chat provides API wrappers in multiple languages, like [one written in python](https://github.com/jadolg/rocketchat_API), that allows accessing the API with clients written in python. Other wrappers provided are java, php and ruby wrappers.
 
 
 
 ## Resources allocation
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|||| 
-|||| 
-|||| 
+|1, 2, 3, 4| Ville Heikkinen | 2.5h| 
+|1, 2, 3, 4| Juho Toratti | 1h | 
+|1, 2, 3, 4| Jari Hyvönen | 1h| 
 |||| 
 |||| 
